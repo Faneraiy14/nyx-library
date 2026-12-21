@@ -6,6 +6,8 @@
 *The NyxOS Library: a signed catalog of apps and add-ons that NyxOS installs from the terminal, the desktop
 "Library" app or the website.*
 
+Частина [Nyxilum](https://github.com/Faneraiy14/portfolio/blob/main/NYXILUM.uk.md) — мого особистого бренду програм.
+
 ## Що тут буде
 
 - **`.nyxapp`** — те, що запускаєш: програми й ігри.
